@@ -1,0 +1,564 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0012",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0012-D000005-R0001",
+  "repository": "BeaconComputingInitiative/Satellite1",
+  "snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [],
+  "coverage": {
+    "documents_hashed": 13,
+    "unresolved_original_creation_dates": 13,
+    "alignment_counts": {
+      "NO_DEVELOPER_LOG_AVAILABLE": 13
+    }
+  },
+  "documents": [
+    {
+      "path": "CONTRIBUTING.md",
+      "project_number": "P0012",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "396ed243ba26f2ec789d9478ee670e466183d983e9fe69dd5ec10c8b4f77987e",
+      "bytes": 1731,
+      "github_blob_sha": "be0a11da06eb68ba0e430124030ccedc8be424d0",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "README.md",
+      "project_number": "P0012",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "4652261d46df096e319b4b2e56cefe806146fe0b18998631a0718e02b8d102b7",
+      "bytes": 19685,
+      "github_blob_sha": "e85c40e30d91a338985f58aa907f325a767cafee",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "8d08cdab1542111207e05d8bf87baa0a1da67142",
+          "author_date": "2026-11-22T01:26:52Z",
+          "committer_date": "2026-11-22T01:26:52Z",
+          "subject": "Initial commit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "SECURITY.md",
+      "project_number": "P0012",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "3180ce8e55c29c6388da5ba909e38872e03135cc85ee2947e40402a6576c146f",
+      "bytes": 2300,
+      "github_blob_sha": "34651e505651f4ecae4542e6962739fa3a70ffc7",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "assets/ICON-SOURCE-SHA256.txt",
+      "project_number": "P0012",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "adff1c9c0f8d3e345f18549523c97200638c0122cc53bdd5b870e1b2f0931ffe",
+      "bytes": 159,
+      "github_blob_sha": "58049ef66ae0c1677196117040a4f0c333d54776",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/IMPLEMENTATION-PLAN.md",
+      "project_number": "P0012",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "578e2c04960880521d619bbda6ea0b81d8c4b31a52cacafe00d11564a221960a",
+      "bytes": 6514,
+      "github_blob_sha": "39aba1c7da355857eb67f15e379cf24371dc8479",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/JSONL-CONTRACT.md",
+      "project_number": "P0012",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "989ef57f44ef07625bda0150ff3493bab084d2f5975548c832cf2abfb33fbb4c",
+      "bytes": 3085,
+      "github_blob_sha": "08cf1d6dce9c0d0089c37991ae13dae90d60ec36",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/ORBIT11-API-CONTRACT.md",
+      "project_number": "P0012",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "96622964aee6e312433603ff63cd98bb5271ed4a3ca062407b547145be0cf415",
+      "bytes": 2119,
+      "github_blob_sha": "167e55566359ce7d492b3e7d0a06b8c8782e57ab",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/RELEASE-NOTES.md",
+      "project_number": "P0012",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d1ccd043535c0308dc1b004c8f38eb7133aa891bb71196fd4867a84e29efdb7d",
+      "bytes": 3914,
+      "github_blob_sha": "d1425424833b8e4e1e35f359e0350bba29a141c7",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/ROGUE-CELL-CLASSIFICATION.md",
+      "project_number": "P0012",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "b7beb34e967c79e6e2bdaab3fb63158ff089e24e08a74ef9a10dcfe071be76a8",
+      "bytes": 5389,
+      "github_blob_sha": "b59ab6b17f83ef3db091b49d5b5bbd3a68f17fa3",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/SECURITY-QUALIFICATION.md",
+      "project_number": "P0012",
+      "document_number": "D000016",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000016-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "61ee83ecd1b546c603c57d862bed39051aaa1a7f7164aba456c334aad1a2c35f",
+      "bytes": 2362,
+      "github_blob_sha": "648ebae998e04477056c9fc25124a8e65cd7e137",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "# Research Build: Security, Privacy, and Release Gates"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/UI-DESIGN.md",
+      "project_number": "P0012",
+      "document_number": "D000017",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000017-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "0ed1da7b8d6648337342a4b44228f965295dcfe40c8938467837ca1e40a47d02",
+      "bytes": 4813,
+      "github_blob_sha": "1a3c7ed0e6627c8fba7d7a4b894af9ab646b506e",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "orbit11-intake/README.md",
+      "project_number": "P0012",
+      "document_number": "D000018",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000018-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "e623180d9d04e7a07647986187c3918c4a62b7b9415004df9397d183f85d6544",
+      "bytes": 4639,
+      "github_blob_sha": "768f750277bdeb491fac38b5896ad4f852f7df71",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "orbit11-intake/requirements.txt",
+      "project_number": "P0012",
+      "document_number": "D000019",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0012-D000019-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "a057873c1efd11dfb58b563ad6ef9c42a227fa9a213ff00c84461638caf942dd",
+      "bytes": 164,
+      "github_blob_sha": "9afe025e3c18b3c1d9cae167afbaaa5f77d3a21e",
+      "source_snapshot_commit": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "73e1bcc762c7f49afe6bde3a6afb91da66025874",
+          "author_date": "2026-11-22T02:39:40Z",
+          "committer_date": "2026-11-22T02:39:40Z",
+          "subject": "feat: publish SATELLITE1 v0.1.5 Orbital Mission Control, cellular intelligence and ORBIT11 candidate intake"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    }
+  ]
+}
