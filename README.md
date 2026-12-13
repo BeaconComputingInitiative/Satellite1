@@ -213,3 +213,11 @@ This software is for devices you own or administer and networks you are explicit
 See [SECURITY.md](SECURITY.md) for disclosure and privacy handling and [CONTRIBUTING.md](CONTRIBUTING.md) for contributions. **No software license has yet been selected**; public source availability alone does not authorize unrestricted reuse, redistribution or commercial deployment. Repository maintainers should choose and commit an appropriate LICENSE before inviting broad redistribution.
 
 **Published source integrity:** Verify the tracked files against [`SHA256SUMS`](SHA256SUMS). The manifest excludes itself to avoid a recursive digest and does not serve as a developer code signature. A separate signed release manifest is required before production distribution.
+
+## BCI portfolio classification — December 2026
+
+Opt-in Android network and cellular telemetry research with local encrypted evidence, JSONL export and candidate ORBIT11 intake. Heuristic observations do not establish rogue-tower identity or compromise.
+
+**Suggested GitHub topics:** `bci` · `android` · `kotlin` · `jetpack-compose` · `network-monitoring` · `cellular-networks` · `telemetry` · `evidence-management` · `sqlite` · `research`
+
+**Developer:** Chance Joaquin Boone · **Developer Seal:** `CJB-DEV-2026-12` · **Integrity:** [SHA256SUMS](SHA256SUMS)
